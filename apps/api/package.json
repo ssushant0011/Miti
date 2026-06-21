@@ -19,7 +19,7 @@
     "arctic": "^1.7.0",
     "better-sqlite3": "^9.6.0",
     "cross-env": "^7.0.3",
-    "drizzle-orm": "^0.30.9",
+    "drizzle-orm": "^0.45.2",
     "hono": "^4.2.8",
     "oslo": "^1.2.0",
     "zod": "^3.23.4"
